@@ -1,0 +1,75 @@
+/* Flex Layout Replacements */
+/* Replace fxLayout="row" */
+.fxLayoutRow {
+  display: flex;
+  flex-direction: row;
+}
+
+/* Replace fxLayout="column" */
+.fxLayoutColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Replace fxLayout="row wrap" */
+.fxLayoutRowWrap {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+/* Replace fxLayout="now" */
+.fxLayoutNow {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+}
+
+/* Replace fxLayout="title-center" */
+.fxLayoutTitleCenter {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Replace fxFlex */
+.fxFlex {
+  flex: 1 1 auto;
+}
+
+/* Replace fxFlex="grow" */
+.fxFlexGrow {
+  flex: 1 1 100%;
+}
+
+/* Common flex utilities */
+.fxLayoutCenter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fxLayoutSpaceBetween {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fxLayoutSpaceAround {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.fxLayoutStart {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.fxLayoutEnd {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}

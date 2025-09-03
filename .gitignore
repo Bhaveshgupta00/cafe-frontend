@@ -1,0 +1,37 @@
+# Node.js dependencies
+/node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Angular build outputs
+/dist
+/tmp
+/out-tsc
+
+# Angular cache
+.angular/cache/
+.angular/
+
+# Environment files (don’t commit secrets)
+src/environments/*.ts
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+/coverage
+
+# Logs
+*.log
+
+# Optional: ignore generated lock files if using only one package manager
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
